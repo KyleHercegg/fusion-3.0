@@ -1,0 +1,35 @@
+{
+	"name": "@rbxts/fusion-3.0",
+	"version": "0.1.0",
+	"description": "A roblox-ts port of Fusion 3.0 — a modern reactive UI library for Roblox.",
+	"main": "src/init.luau",
+	"typings": "src/index.d.ts",
+	"scripts": {
+		"typecheck": "tsc --noEmit"
+	},
+	"keywords": [
+		"roblox",
+		"roblox-ts",
+		"fusion",
+		"ui",
+		"reactive"
+	],
+	"author": "Kyle Herceg",
+	"license": "MIT",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/kyleherceg/fusion-3.0.git"
+	},
+	"homepage": "https://elttob.uk/Fusion/0.3/",
+	"files": [
+		"src"
+	],
+	"publishConfig": {
+		"access": "public"
+	},
+	"devDependencies": {
+		"@rbxts/compiler-types": "^3.0.0-types.0",
+		"@rbxts/types": "^1.0.916",
+		"typescript": "^5.9.3"
+	}
+}

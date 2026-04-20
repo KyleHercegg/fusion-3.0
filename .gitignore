@@ -1,0 +1,41 @@
+# Dependencies
+/node_modules
+
+# Build output (this package ships Luau source directly, but keep ignored for
+# contributors who run the old `rbxtsc` build locally)
+/out
+/include
+*.tsbuildinfo
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# npm pack artifacts
+*.tgz
+
+# Editor / IDE
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env files
+.env
+.env.local
+.env.*.local
+
+# Rojo / Roblox tooling
+*.rbxl
+*.rbxlx
+*.rbxl.lock
+*.rbxlx.lock
+/sourcemap.json
